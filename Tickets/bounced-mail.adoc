@@ -4,8 +4,8 @@ Bounced Mail
 .Process to Deal with Items in Bounced Mail Queue
 * Ticket is received in Bounced Mail Queue; determine the type of bounce
 ** Report = Notify Library there was a typo in the email
-** Recurring Report = This is subject to change; determine whether email is obsolete (e.g. search RT and see if a related ticket exists asking for it to be unsubscribed from the Coop website) or there is some other isolated insodent causing it (e.g. autoreply when on vacation)
-*** If the email is obsolete, ask Tina to remove that email from the recurring report
+** Recurring Report = This is subject to change; determine whether email is obsolete (e.g. search RT and see if a related ticket exists asking for it to be unsubscribed from the Co-op website) or there is some other isolated insodent causing it (e.g. autoreply when on vacation)
+*** If the email is obsolete, ask Tina to remove that email from the recurring report (ticket may be added as child of RT 125748)
 *** If it's something like an autoreply about vacation, just delete the ticket
 ** Out of Office = Ususally just delete, but read the message first; e.g. if it is a retirement remove from mailing list
 ** Password Reset Request = Notify Library
@@ -21,7 +21,7 @@ Bounced Mail
 . Add Library as Requestor
 . Email the patrons library to follow-up
 
-Hello
+Hello,
 
 We received the following report completion notification as a bounced email.
 
@@ -29,7 +29,7 @@ Email sent to {Insert Email Address}
 
 {Insert Report Details}
 
-It appears as though the email address was maybe entered incorrectly. If this is a recurring report, you will need to delete the exisiting report and set it up using the correct email address.
+It appears an email may have been entered incorrectly. If this is a recurring report, you will need to delete the exisiting report and set it up using the correct email address.
 
 Instructions can be found here http://docs.sitka.bclibraries.ca/Sitka/current/html/recurring-report.html
 
@@ -66,7 +66,8 @@ It is good practice to set up a generic account, like info@nameofyourlibrary.ca,
 Please let us know if you have any questions.
 
 .Website
-. Follow-up with the appropriate Group (NNELS, Licensing, LibPress)
+. Follow-up with David if it's a bounced message from the Sitka, Licensing, LibPress groups on the Co-op website
+. If it's a bounceback from an email getting NNELS updates, comment on the ticket Megan Sellmer (who manages this mailing list)
 
 .Auto-Reply / Out of Office
 . Read the message if regular vacation - Just delete the ticket
